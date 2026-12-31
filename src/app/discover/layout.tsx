@@ -49,7 +49,6 @@ export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [
-      { url: "/favicon.ico" },
       { url: "/discover-assets/brand/icon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/discover-assets/brand/icon-192.png", sizes: "192x192", type: "image/png" },
       { url: "/discover-assets/brand/icon-270.png", sizes: "270x270", type: "image/png" },
