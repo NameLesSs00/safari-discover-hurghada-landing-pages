@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@safari/*": ["./src/sites/safari/*"],
+      "@discover/*": ["./src/sites/discover/*"]
     }
   },
   "include": [
@@ -30,5 +32,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules", "componetsfromwebsite"]
+  "exclude": ["node_modules", "componetsfromwebsite", "discover-hurghada"]
 }

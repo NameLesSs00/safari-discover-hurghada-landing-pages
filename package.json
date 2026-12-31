@@ -1,11 +1,11 @@
 {
-  "name": "safari-hurghada-landing-page",
+  "name": "safari-discover-hurghada-landing-pages",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node server.js",
     "lint": "eslint"
   },
   "dependencies": {

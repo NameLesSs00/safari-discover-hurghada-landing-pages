@@ -1,0 +1,532 @@
+[
+  {
+    "id": "cairo-day-trip-by-flight",
+    "slug": "cairo-day-trip-by-flight",
+    "title": "Overday Cairo (by Flight)",
+    "category": "History",
+    "tagline": "The Pyramids and the Sphinx, without the long road.",
+    "shortDescription": "Fly from Hurghada to Cairo for the Pyramids of Giza, the Sphinx and the Egyptian Museum in one VIP day.",
+    "description": [
+      "This is the premium way to visit Egypt's most famous landmarks in a single day. Instead of a long bus journey, you fly from Hurghada to Cairo in about an hour and spend your time exploring rather than sitting on the road.",
+      "With a private Egyptologist guide, stand before the Great Pyramid of Giza, the last surviving wonder of the ancient world, and meet the enigmatic Sphinx. After lunch, explore treasures of the pharaohs at the Egyptian Museum.",
+      "Return flights, private air-conditioned transfers in Cairo, entrance fees and lunch are all included, so you can relax and enjoy a seamless VIP experience."
+    ],
+    "price": { "amount": 320, "currency": "EUR", "unit": "person" },
+    "startTime": "04:30 AM",
+    "duration": { "value": 1, "unit": "days" },
+    "pickup": "Free hotel pick-up and airport transfers",
+    "groupSize": "Private or small groups, max 10",
+    "rating": 4.9,
+    "reviews": 236,
+    "images": [
+      "/discover-assets/images/trips/cairo-day-trip-by-flight/1.jpg",
+      "/discover-assets/images/trips/cairo-day-trip-by-flight/2.jpg",
+      "/discover-assets/images/trips/cairo-day-trip-by-flight/3.jpg",
+      "/discover-assets/images/trips/cairo-day-trip-by-flight/4.jpg",
+      "/discover-assets/images/trips/cairo-day-trip-by-flight/5.jpg"
+    ],
+    "highlights": [
+      "Return domestic flights between Hurghada and Cairo",
+      "Pyramids of Giza and the Great Sphinx",
+      "Treasures of the pharaohs at the Egyptian Museum",
+      "Private Egyptologist guide and air-conditioned vehicle",
+      "Lunch at a local restaurant with Pyramid views"
+    ],
+    "itinerary": [
+      { "time": "04:30 AM", "title": "Hotel Pick-up", "description": "Transfer to Hurghada International Airport for your flight to Cairo." },
+      { "time": "07:30 AM", "title": "Arrival in Cairo", "description": "Meet your private guide and drive to the Giza Plateau." },
+      { "time": "08:30 AM", "title": "Pyramids and Sphinx", "description": "Explore the Pyramids of Giza and the Great Sphinx with your Egyptologist." },
+      { "time": "12:30 PM", "title": "Lunch", "description": "Egyptian lunch at a restaurant with views of the Pyramids." },
+      { "time": "02:00 PM", "title": "Egyptian Museum", "description": "Discover royal mummies, statues and pharaonic treasures." },
+      { "time": "07:00 PM", "title": "Flight Back to Hurghada", "description": "Return flight and transfer to your hotel." }
+    ],
+    "includes": [
+      "Return domestic flights Hurghada - Cairo",
+      "Hotel and airport transfers in Hurghada",
+      "Private air-conditioned transport in Cairo",
+      "Private Egyptologist guide",
+      "Entrance fees to the Giza Plateau and Egyptian Museum",
+      "Lunch at a local restaurant",
+      "Bottled water"
+    ],
+    "excludes": [
+      "Entry inside the Great Pyramid",
+      "Royal Mummies Hall ticket",
+      "Camel or horse ride at the Pyramids",
+      "Personal expenses",
+      "Tips for guide and driver"
+    ],
+    "whatToBring": [
+      "Original passport (required for flights)",
+      "Comfortable walking shoes",
+      "Hat and sunglasses",
+      "Sunscreen",
+      "Light jacket for the early flight",
+      "Camera",
+      "Cash for optional extras and tips"
+    ],
+    "guestReviews": [
+      {
+        "author": "Daniel M.",
+        "country": "United Kingdom",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "Flying instead of spending 12 hours on a bus made all the difference. Our guide knew every detail about the Pyramids and gave us plenty of time for photos."
+      },
+      {
+        "author": "Laura K.",
+        "country": "Germany",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "Seamless from hotel pick-up in Hurghada to the return flight. Lunch overlooking the Giza Plateau was a highlight of our entire holiday."
+      },
+      {
+        "author": "Tomasz W.",
+        "country": "Poland",
+        "date": "September 2026",
+        "rating": 5,
+        "comment": "Well organized VIP day. The Egyptian Museum was incredible and the private car in Cairo was spotless and air-conditioned."
+      }
+    ],
+    "featured": true,
+    "badge": "VIP"
+  },
+  {
+    "id": "luxor-day-trip",
+    "slug": "luxor-day-trip",
+    "title": "Overday Luxor",
+    "category": "History",
+    "tagline": "Walk through the world's greatest open-air museum.",
+    "shortDescription": "Valley of the Kings, Karnak Temple and Hatshepsut's temple in one guided day from Hurghada, lunch included.",
+    "description": [
+      "Discover why Luxor is called the world's greatest open-air museum. Leaving Hurghada early in the morning by air-conditioned coach, you will travel through the desert to the ancient city of Thebes, capital of Egypt's New Kingdom.",
+      "On the West Bank, explore the royal tombs of the Valley of the Kings, the striking terraced Temple of Queen Hatshepsut and the giant Colossi of Memnon. After lunch overlooking the Nile, cross to the East Bank to wander the vast columned halls of Karnak Temple.",
+      "An expert Egyptologist guide brings 3,500 years of history to life throughout the day, before you return to your hotel in the evening."
+    ],
+    "price": { "amount": 65, "currency": "EUR", "unit": "person" },
+    "startTime": "05:00 AM",
+    "duration": { "value": 1, "unit": "days" },
+    "pickup": "Free hotel pick-up in Hurghada",
+    "groupSize": "Small groups, max 20",
+    "rating": 4.8,
+    "reviews": 857,
+    "images": [
+      "/discover-assets/images/trips/luxor-day-trip/1.jpg",
+      "/discover-assets/images/trips/luxor-day-trip/2.jpg",
+      "/discover-assets/images/trips/luxor-day-trip/3.jpg",
+      "/discover-assets/images/trips/luxor-day-trip/4.jpg",
+      "/discover-assets/images/trips/luxor-day-trip/5.jpg"
+    ],
+    "highlights": [
+      "Explore three royal tombs in the Valley of the Kings",
+      "Temple of Queen Hatshepsut and the Colossi of Memnon",
+      "The great hypostyle hall of Karnak Temple",
+      "Lunch at a restaurant on the Nile",
+      "Expert English-speaking Egyptologist guide"
+    ],
+    "itinerary": [
+      { "time": "05:00 AM", "title": "Hotel Pick-up", "description": "Board an air-conditioned coach for the scenic drive to Luxor." },
+      { "time": "09:30 AM", "title": "Valley of the Kings", "description": "Visit three royal tombs decorated with vivid hieroglyphs." },
+      { "time": "11:30 AM", "title": "Hatshepsut Temple and Colossi of Memnon", "description": "See the terraced mortuary temple and the twin giant statues." },
+      { "time": "01:00 PM", "title": "Lunch by the Nile", "description": "Enjoy an Egyptian lunch at a Nile-side restaurant." },
+      { "time": "02:30 PM", "title": "Karnak Temple", "description": "Explore the largest temple complex of ancient Egypt." },
+      { "time": "09:00 PM", "title": "Return to Hurghada", "description": "Drive back and drop-off at your hotel in the evening." }
+    ],
+    "includes": [
+      "Hotel pick-up and drop-off in Hurghada",
+      "Air-conditioned transport",
+      "Professional Egyptologist guide",
+      "Entrance fees to all listed sites",
+      "Lunch at a Nile-side restaurant",
+      "Bottled water"
+    ],
+    "excludes": [
+      "Tomb of Tutankhamun ticket",
+      "Felucca ride on the Nile (optional)",
+      "Drinks with lunch",
+      "Personal expenses",
+      "Tips for guide and driver"
+    ],
+    "whatToBring": [
+      "Comfortable walking shoes",
+      "Hat and sunglasses",
+      "Sunscreen",
+      "Passport copy",
+      "Light layers for the early start",
+      "Camera",
+      "Cash for optional extras"
+    ],
+    "guestReviews": [
+      {
+        "author": "Sophie R.",
+        "country": "Netherlands",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "Karnak Temple and the Valley of the Kings left us speechless. Long day with an early start, but our Egyptologist guide kept everyone engaged."
+      },
+      {
+        "author": "Mark H.",
+        "country": "United Kingdom",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "Great value for money. Comfortable bus, tasty lunch by the Nile, and well-paced stops without feeling rushed at Hatshepsut Temple."
+      },
+      {
+        "author": "Anna P.",
+        "country": "Czech Republic",
+        "date": "August 2026",
+        "rating": 4,
+        "comment": "Unforgettable history and very friendly driver and guide. Just bring a hat and extra water because midday in Luxor gets hot."
+      }
+    ],
+    "featured": true,
+    "badge": "Must See"
+  },
+  {
+    "id": "cleopatra-spa-hamam-plus",
+    "slug": "cleopatra-spa-hamam-plus",
+    "title": "Cleopatra Spa: Hamam & Cleopatra Plus",
+    "category": "Spa",
+    "tagline": "A royal Egyptian hammam, peeling and full-body massage ritual.",
+    "shortDescription": "Relax for 3 hours at Cleopatra Spa Hurghada with sauna, steam bath, jacuzzi, Turkish hammam, coconut scrub, face mask and 45-min massage.",
+    "description": [
+      "Indulge in the signature Hamam & Cleopatra Plus program at Cleopatra Spa in Hurghada. Designed as a complete multi-step wellness ritual, it systematically warms, cleanses, exfoliates and deeply relaxes your body.",
+      "Begin with a sauna session, herbal steam bath and jacuzzi hydromassage to open pores and release muscle tension. Continue into the heated Turkish/Moroccan hammam for a traditional olive-soap foam wash and full-body exfoliation peeling, followed by a gentle coconut body scrub and hydrating Cleopatra facial mask.",
+      "Complete your spa journey with a soothing 45-minute full-body relaxing massage using warm aromatic oils, plus hot herbal tea in the relaxation lounge before returning to your hotel."
+    ],
+    "price": { "amount": 25, "currency": "EUR", "unit": "person" },
+    "startTime": "Flexible",
+    "duration": { "value": 3, "unit": "hours" },
+    "pickup": "Free hotel pick-up in Hurghada",
+    "groupSize": "Private treatment rooms",
+    "rating": 4.9,
+    "reviews": 318,
+    "images": [
+      "/discover-assets/images/trips/cleopatra-spa-hamam-plus/1.jpg",
+      "/discover-assets/images/trips/cleopatra-spa-hamam-plus/2.jpg",
+      "/discover-assets/images/trips/cleopatra-spa-hamam-plus/3.jpg",
+      "/discover-assets/images/trips/cleopatra-spa-hamam-plus/4.jpg",
+      "/discover-assets/images/trips/cleopatra-spa-hamam-plus/5.jpg"
+    ],
+    "highlights": [
+      "Sauna session, herbal steam bath and warm jacuzzi",
+      "Traditional Turkish/Moroccan hammam with foam wash and peeling",
+      "Coconut body scrub and hydrating Cleopatra facial mask",
+      "45-minute full-body relaxing aromatic oil massage",
+      "Hot herbal tea in the relaxation lounge"
+    ],
+    "itinerary": [
+      { "time": "00:00", "title": "Hotel Pick-up & Welcome", "description": "Air-conditioned transfer to Cleopatra Spa Hurghada and welcome check-in." },
+      { "time": "00:20", "title": "Sauna, Steam & Jacuzzi", "description": "Dry sauna, wet steam bath and jacuzzi jets to open pores and ease tension." },
+      { "time": "01:05", "title": "Hamam, Foam Wash & Peeling", "description": "Traditional kessa exfoliation and olive-soap foam wash on heated marble." },
+      { "time": "01:40", "title": "Coconut Scrub & Cleopatra Mask", "description": "Gentle coconut body peeling paired with a hydrating Cleopatra facial mask." },
+      { "time": "02:00", "title": "45-Minute Full-Body Massage", "description": "Soothing full-body massage using warm aromatic oils." },
+      { "time": "02:45", "title": "Lounge & Hotel Return", "description": "Enjoy complimentary herbal tea before your transfer back to your hotel." }
+    ],
+    "includes": [
+      "Round-trip hotel transfer within central Hurghada",
+      "Sauna, steam bath and jacuzzi access",
+      "Turkish/Moroccan hammam with peeling and foam wash",
+      "Coconut body scrub and Cleopatra facial mask",
+      "45-minute full-body relaxing massage",
+      "Towels, slippers and hot herbal tea"
+    ],
+    "excludes": [
+      "Transfer surcharge from Sahl Hasheesh & Makadi Bay (EUR 5)",
+      "Transfer surcharge from El Gouna, Soma Bay & Safaga (EUR 10)",
+      "Personal expenses and extra treatments",
+      "Tips for therapists"
+    ],
+    "whatToBring": [
+      "Swimwear",
+      "Spare clothes",
+      "Cash for extras or tips"
+    ],
+    "guestReviews": [
+      {
+        "author": "Elena S.",
+        "country": "Germany",
+        "date": "December 2026",
+        "rating": 5,
+        "comment": "Best way to spend an afternoon after a long flight. The hammam peeling and coconut scrub left my skin so soft, and the 45-minute massage was heavenly."
+      },
+      {
+        "author": "Hannah T.",
+        "country": "United Kingdom",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "Booked the Cleopatra Plus package on WhatsApp and pick-up was right on time. Very clean spa, warm staff, and lovely mint tea at the end."
+      },
+      {
+        "author": "Nadia B.",
+        "country": "France",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "Amazing value for 3 full hours of sauna, steam, jacuzzi, hammam, face mask and massage. We came back a second time before flying home."
+      }
+    ],
+    "featured": true,
+    "badge": "Best Seller"
+  },
+  {
+    "id": "hurghada-airport-transfer",
+    "slug": "hurghada-airport-transfer",
+    "title": "Hurghada Airport to Hotel Transfer",
+    "category": "Transfer",
+    "tagline": "Private, stress-free arrival straight to your resort door.",
+    "shortDescription": "Direct private air-conditioned transfer from Hurghada International Airport to your hotel with meet-and-greet service.",
+    "description": [
+      "Start your Red Sea holiday the easy way with a private, direct transfer from Hurghada International Airport (HRG) to your hotel. No waiting for shared buses or multiple resort drop-offs.",
+      "Your driver meets you outside the arrivals hall holding a name sign, assists with your luggage and takes you straight to your accommodation in a clean, air-conditioned vehicle.",
+      "Flight tracking is included so your driver waits even if your flight is delayed. Fixed price of €25 per private transfer."
+    ],
+    "price": { "amount": 25, "currency": "EUR", "unit": "transfer" },
+    "startTime": "24/7",
+    "duration": { "value": 1, "unit": "hours" },
+    "pickup": "Hurghada International Airport (HRG) arrivals",
+    "groupSize": "Private vehicle, 1-4 guests",
+    "rating": 4.9,
+    "reviews": 412,
+    "images": [
+      "/discover-assets/images/trips/hurghada-airport-transfer/1.jpg",
+      "/discover-assets/images/trips/hurghada-airport-transfer/2.jpg",
+      "/discover-assets/images/trips/hurghada-airport-transfer/3.jpg",
+      "/discover-assets/images/trips/hurghada-airport-transfer/4.jpg",
+      "/discover-assets/images/trips/hurghada-airport-transfer/5.jpg"
+    ],
+    "highlights": [
+      "Direct private door-to-door transfer from HRG to your hotel",
+      "Meet-and-greet service with name sign at arrivals",
+      "Flight delay monitoring at no extra cost",
+      "Clean, modern air-conditioned vehicle",
+      "Fixed €25 rate per transfer"
+    ],
+    "itinerary": [
+      { "time": "Arrival", "title": "Meet & Greet", "description": "Meet your driver at the Hurghada Airport arrivals exit with your name sign." },
+      { "time": "+10 min", "title": "Luggage & Boarding", "description": "Assistance with luggage and boarding your private air-conditioned vehicle." },
+      { "time": "+30-45 min", "title": "Hotel Drop-off", "description": "Smooth, direct drop-off at the main entrance of your Hurghada hotel." }
+    ],
+    "includes": [
+      "One-way private airport-to-hotel transfer",
+      "Air-conditioned modern vehicle",
+      "Professional English-speaking driver",
+      "Meet-and-greet at airport arrivals",
+      "Flight tracking and parking fees",
+      "Bottled water"
+    ],
+    "excludes": [
+      "Return hotel-to-airport transfer (available on request)",
+      "Outlying area surcharge (El Gouna, Soma Bay, Makadi, Sahl Hasheesh)",
+      "Tips for the driver"
+    ],
+    "whatToBring": [
+      "Flight number and arrival time",
+      "Hotel name and booking confirmation",
+      "Cash for payment or tips"
+    ],
+    "guestReviews": [
+      {
+        "author": "James B.",
+        "country": "Ireland",
+        "date": "December 2026",
+        "rating": 5,
+        "comment": "Our flight landed 40 minutes late and the driver was still waiting outside arrivals with a sign with our name. Straight to the hotel in 20 minutes."
+      },
+      {
+        "author": "Katarina N.",
+        "country": "Slovakia",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "Spotless modern van with ice-cold air conditioning and bottled water waiting inside. Worth every cent of the €25 fixed price."
+      },
+      {
+        "author": "David L.",
+        "country": "United Kingdom",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "Super easy booking via WhatsApp and polite driver who helped with all our luggage. No waiting for a shared coach!"
+      }
+    ],
+    "featured": false,
+    "badge": "Private"
+  },
+  {
+    "id": "quad-safari-bedouin-dinner",
+    "slug": "quad-safari-bedouin-dinner",
+    "title": "Quad Safari and Bedouin Dinner",
+    "category": "Desert",
+    "tagline": "Ride into the desert, stay for the sunset and the stars.",
+    "shortDescription": "Drive a quad bike across the Eastern Desert, visit a Bedouin village, ride a camel and enjoy a BBQ dinner and show.",
+    "description": [
+      "Trade the beach for golden dunes and rugged mountains. After a short safety briefing, you will drive your own quad bike in convoy deep into the Eastern Desert, stopping for photos as the landscape opens up around you.",
+      "At a traditional Bedouin village, you will learn about desert life, bake bread, enjoy a short camel ride and sip fragrant Bedouin tea while the sun sets over the mountains.",
+      "The evening ends with a BBQ dinner under the stars, followed by a lively show with a tanoura dancer and music before you transfer back to your hotel."
+    ],
+    "price": { "amount": 25, "currency": "EUR", "unit": "person" },
+    "startTime": "02:00 PM",
+    "duration": { "value": 6, "unit": "hours" },
+    "pickup": "Free hotel pick-up in Hurghada",
+    "groupSize": "Shared group, max 25 guests",
+    "rating": 4.7,
+    "reviews": 742,
+    "images": [
+      "/discover-assets/images/trips/quad-safari-bedouin-dinner/1.jpg",
+      "/discover-assets/images/trips/quad-safari-bedouin-dinner/2.jpg",
+      "/discover-assets/images/trips/quad-safari-bedouin-dinner/3.jpg",
+      "/discover-assets/images/trips/quad-safari-bedouin-dinner/4.jpg",
+      "/discover-assets/images/trips/quad-safari-bedouin-dinner/5.jpg"
+    ],
+    "highlights": [
+      "Drive your own quad bike through the Eastern Desert",
+      "Visit an authentic Bedouin village",
+      "Camel ride and sunset over the mountains",
+      "BBQ dinner under the stars",
+      "Tanoura dance and live entertainment"
+    ],
+    "itinerary": [
+      { "time": "02:00 PM", "title": "Hotel Pick-up", "description": "Transfer to the safari camp at the edge of the desert." },
+      { "time": "02:45 PM", "title": "Quad Bike Ride", "description": "Safety briefing and a convoy ride across dunes and desert tracks." },
+      { "time": "04:00 PM", "title": "Bedouin Village", "description": "Bedouin tea, bread baking and a short camel ride." },
+      { "time": "05:30 PM", "title": "Desert Sunset", "description": "Watch the sun go down over the Red Sea Mountains." },
+      { "time": "06:30 PM", "title": "BBQ Dinner and Show", "description": "Dinner under the stars followed by a tanoura dance performance." },
+      { "time": "08:00 PM", "title": "Return to Hotel", "description": "Transfer back to your hotel in Hurghada." }
+    ],
+    "includes": [
+      "Hotel pick-up and drop-off in Hurghada",
+      "Quad bike (one per person or shared)",
+      "Helmet and scarf",
+      "Bedouin village visit",
+      "Short camel ride",
+      "Bedouin tea",
+      "BBQ dinner",
+      "Tanoura show",
+      "Water and soft drinks"
+    ],
+    "excludes": [
+      "Single quad supplement (EUR 10)",
+      "Photos and videos",
+      "Additional drinks",
+      "Tips for guides"
+    ],
+    "whatToBring": [
+      "Closed shoes",
+      "Sunglasses",
+      "Scarf or buff for dust",
+      "Sunscreen",
+      "Light jacket for the evening",
+      "Cash for extras"
+    ],
+    "guestReviews": [
+      {
+        "author": "Oliver G.",
+        "country": "Germany",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "So much fun riding the quad bikes through the desert mountains at sunset! The Bedouin tea, camel ride and evening tanoura show were great."
+      },
+      {
+        "author": "Maya C.",
+        "country": "Netherlands",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "The guides made sure everyone stayed safe in the convoy and took awesome sunset photos for us. BBQ dinner under the stars was delicious."
+      },
+      {
+        "author": "Lukas V.",
+        "country": "Austria",
+        "date": "September 2026",
+        "rating": 4,
+        "comment": "Really enjoyable safari experience for the price. Definitely bring closed shoes and sunglasses for the desert dust."
+      }
+    ],
+    "featured": false,
+    "badge": "Best Seller"
+  },
+  {
+    "id": "private-jeep-safari",
+    "slug": "private-jeep-safari",
+    "title": "Private Jeep Safari",
+    "category": "Desert",
+    "tagline": "A desert adventure tailored entirely to you.",
+    "shortDescription": "A private 4x4 jeep tour through the desert and mountains, with a Bedouin camp, sunset views and an optional dinner.",
+    "description": [
+      "Most safari tours are crowded and rushed. This private jeep safari is different: your own 4x4 and driver-guide take you through canyons, sand valleys and mountain passes, stopping wherever you want for photos and exploring.",
+      "Visit a peaceful Bedouin camp for tea and an introduction to desert traditions, then head to a scenic viewpoint to watch the sunset paint the mountains gold and red.",
+      "Add an optional private Bedouin dinner under the stars to complete an unforgettable evening. Ideal for families, couples and anyone who prefers comfort and privacy."
+    ],
+    "price": { "amount": 65, "currency": "EUR", "unit": "person" },
+    "startTime": "03:00 PM",
+    "duration": { "value": 4, "unit": "hours" },
+    "pickup": "Free private hotel pick-up in Hurghada",
+    "groupSize": "Private trip, 2-6 guests",
+    "rating": 4.9,
+    "reviews": 118,
+    "images": [
+      "/discover-assets/images/trips/private-jeep-safari/1.jpg",
+      "/discover-assets/images/trips/private-jeep-safari/2.jpg",
+      "/discover-assets/images/trips/private-jeep-safari/3.jpg",
+      "/discover-assets/images/trips/private-jeep-safari/4.jpg",
+      "/discover-assets/images/trips/private-jeep-safari/5.jpg"
+    ],
+    "highlights": [
+      "Private 4x4 jeep with your own driver-guide",
+      "Canyons, sand valleys and Red Sea Mountain views",
+      "Visit a quiet Bedouin camp",
+      "Private sunset viewpoint",
+      "Optional Bedouin dinner under the stars"
+    ],
+    "itinerary": [
+      { "time": "03:00 PM", "title": "Private Pick-up", "description": "Your 4x4 jeep collects you from your hotel." },
+      { "time": "03:30 PM", "title": "Desert Drive", "description": "Off-road drive through canyons and sand valleys with photo stops." },
+      { "time": "04:45 PM", "title": "Bedouin Camp", "description": "Bedouin tea and an introduction to desert life." },
+      { "time": "05:30 PM", "title": "Sunset Viewpoint", "description": "Watch the sunset from a quiet mountain viewpoint." },
+      { "time": "07:00 PM", "title": "Return to Hotel", "description": "Private transfer back to your hotel." }
+    ],
+    "includes": [
+      "Private hotel pick-up and drop-off",
+      "Private 4x4 jeep with driver-guide",
+      "Bedouin camp visit",
+      "Bedouin tea",
+      "Sunset viewpoint stop",
+      "Water and soft drinks"
+    ],
+    "excludes": [
+      "Private Bedouin dinner (EUR 15 per person)",
+      "Camel ride (optional)",
+      "Tips for the driver-guide"
+    ],
+    "whatToBring": [
+      "Comfortable closed shoes",
+      "Sunglasses",
+      "Sunscreen",
+      "Light jacket for the evening",
+      "Camera",
+      "Cash for extras"
+    ],
+    "guestReviews": [
+      {
+        "author": "Claire D.",
+        "country": "United Kingdom",
+        "date": "December 2026",
+        "rating": 5,
+        "comment": "Having our own 4x4 jeep and driver meant zero crowds and total flexibility. Watching the sunset over the Red Sea Mountains in peace was magical."
+      },
+      {
+        "author": "Stefan R.",
+        "country": "Switzerland",
+        "date": "November 2026",
+        "rating": 5,
+        "comment": "Perfect for our family with kids who didn't want to ride quad bikes. Smooth off-road drive, warm Bedouin hospitality and incredible photo stops."
+      },
+      {
+        "author": "Amira F.",
+        "country": "United Arab Emirates",
+        "date": "October 2026",
+        "rating": 5,
+        "comment": "We added the optional private Bedouin dinner and it was worth it. One of the calmest, most memorable evenings of our trip to Hurghada."
+      }
+    ],
+    "featured": false,
+    "badge": "Private"
+  }
+]
